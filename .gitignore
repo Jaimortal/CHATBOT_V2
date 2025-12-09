@@ -1,0 +1,7 @@
+.rasa/
+bukbot/
+models/
+
+testing.py
+testing2.py
+style.css

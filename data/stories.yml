@@ -1,0 +1,53 @@
+version: "3.1"
+
+stories:
+
+- story: greetings 
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- story: ict info
+  steps:
+    - intent: about_ict
+    - action: action_reply_from_json
+
+- story: wifi access
+  steps:
+    - intent: get_wifi_access
+    - action: action_reply_from_json
+
+- story: ict mission
+  steps:
+    - intent: ict_mission
+    - action: action_reply_from_json
+
+- story: about buksu
+  steps:
+    - intent: about_buksu
+    - action: action_reply_from_json
+
+- story: medical clinic info
+  steps:
+    - intent: medic_clinic
+    - action: action_reply_from_json
+
+- story: medical mission
+  steps:
+    - intent: med_mission
+    - action: action_reply_from_json
+
+- story: medical vision
+  steps:
+    - intent: med_vision
+    - action: action_reply_from_json
+
+- story: medical location
+  steps:
+    - intent: buksu_med_loc
+    - action: action_reply_from_json
+
+- story: ask more follow-up
+  steps:
+    - intent: ask_more
+    - action: action_reply_from_json

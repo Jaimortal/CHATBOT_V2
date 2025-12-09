@@ -1,0 +1,86 @@
+version: "3.1"
+
+nlu:
+
+- intent: about_ict
+  examples: |
+    - What is ICT?
+    - Tell me about ICT
+    - What does ICT do?
+
+- intent: get_wifi_access
+  examples: |
+    - How can I get wifi access?
+    - I need wifi
+    - Where do I get campus wifi?
+
+- intent: ict_mission
+  examples: |
+    - ICT mission
+    - What is the mission of ICT?
+    - Tell me ICT mission
+
+- intent: about_buksu
+  examples: |
+    - Tell me about BukSU
+    - What is Bukidnon State University?
+    - About Buksu info
+
+- intent: medic_clinic
+  examples: |
+    - Where is the medical clinic?
+    - Tell me about the university clinic
+    - BukSU medical clinic info
+
+- intent: med_mission
+  examples: |
+    - Medical clinic mission
+    - What is the mission of Buksu Medical clinic?
+    - Tell me medical mission
+
+- intent: med_vision
+  examples: |
+    - Medical clinic vision
+    - What is the vision of Buksu clinic?
+    - Tell me clinic vision
+
+- intent: buksu_med_loc
+  examples: |
+    - Where is the Buksu medical clinic located?
+    - Clinic location
+    - Where is the clinic?
+
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - good morning
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - thank you
+
+- intent: nlu_fallback
+  examples: |
+    - asjdasjdasd
+    - lkajsdnajsndas
+    - nonsense question
+
+- intent: ask_more
+  examples: |
+    - Can you tell me more?
+    - More info please
+    - Continue
+    - go on
+    - yes
+    - yes please
+    - yes sure
+    - sure
+    - go ahead
+    - continue
+    - tell me more
+    - more info please
+    - okay more
+    - next

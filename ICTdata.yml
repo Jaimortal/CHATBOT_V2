@@ -1,0 +1,77 @@
+version: "3.1"
+
+nlu:
+- intent: about
+  examples: |
+    - what is ICT
+    - ICT
+    - about cit
+
+- intent: wifi_access
+  examples: |
+    - wifi access
+    - how to get wifi
+    - hows wifi
+
+- intent: wifi_access_loc
+  examples: |
+    - wifi access
+    - Wifi loc
+
+- intent: wifi_access_lab
+  examples: |
+    - Wifi accLOC
+
+- intent: ict_mission
+  examples: |
+    - what is ICT Mission
+    - ICT Mission
+    - mission of ict
+
+- intent: location_best_wifi
+  examples: |
+    - Location for the best wifi spot
+    - wifi spot
+    - spot for wifi
+    - wifi area
+    - wifi Location
+    - best wifi location
+
+- intent: ict_vision
+  examples: |
+    - what is ict vission
+    - ict mission
+    - mission of ict
+
+
+responses:
+  utter_about:
+  - text: "The Information & Communications Technology Services Unit (ICT-SU) of Bukidnon State University"
+  - text: "It handles the technical aspect of the university processes involving the areas of information systems, network, technical services, and web development. It is also involved in the expansion of IT infrastructure and hardware, maintenance and upgrade of Computer Laboratories and Audio-Visual Center, management of internet bandwidth, IT training, and technical support."
+
+  utter_wifi_access:
+  - text: "Apparently theres no data of process on how could you get some wifi access, but i can give you some tutorial on where could you get it. do you want me to include it?"
+
+  utter_wifi_access_loc:
+  - text: "Heres how you could get any wifi connection that ICT could offer to you."
+  - text: "Go to Finance Building 3rd floor."
+  - text: "In front of Audio laboratory you could See ICT office"
+
+  utter_wifi_access_lab:
+  - text: "You can see all of those numbers computer laboratory? if you see Comlab 6 Computer Laboratory 6, then you should see the ICT office which is located on the right side of comlab 6 - Computer Laboratory 6"
+
+  utter_ict_mission:
+  - text: "To provide reliable and secure ICT infrastructure and services framework enable for the academic community to exploit innovative information technologies that will support instruction, research, extension and production"
+
+  utter_location_best_wifi:
+  - text: "There are some places in buksu that has the best wifi Spot"
+  - text: "For those who are using Smart Wifi here are the best Spots"
+  - text: "COT building - COT lobby 1st Floor"
+  - text: "CAS Building - CAS Old Building Lobby"
+  - text: "Old COT Building - Student Lounge"
+  - text: "University Library - from 1st to 3rd floor"
+  - text: "University Library - Gymnasium Entrance"
+  - text: "For more Information and location of the best wifi Spot in BUKSU, visit https://ictsu.buksu.edu.ph/buksu-smart-wifi/"
+
+  utter_ict_vision:
+  - text: "Innovative and motivated technology professionals providing secure ICT infrastructure and excellent service"

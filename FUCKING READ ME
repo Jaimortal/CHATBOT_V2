@@ -1,0 +1,45 @@
+#First of all, rasa can only interact with YML and JSON. for for the best output
+#and working will system. we will use YML as the DATA SHeet for training the rasa
+
+
+/ 
+#- First fucking help me with the data sheet, we need this fucking bullshit to train the bot
+#- Second make sure on the keywords is word by word, not whole paragraph fucking bullshit
+#- avoid duplicating keywords, for chatbot not be able to confuse in data was sent.
+/
+
+
+
+//
+# THIS IS FOR THE TRAINOR OF THE RASA
+#- Make sure to not fucking send the old fucking rasa trained model
+#- make it the newst model to sent as possible
+
+
+
+
+__________________________________________________________________________________________
+
+
+guide to run the entire project
+
+git clone <your-repo-url>
+cd <your-project-folder>
+
+python -m venv venv
+venv\Scripts\activate
+
+pip install -r requirements.txt
+pip install rasa
+
+
+#train the rasa befor you run it
+rasa train
+rasa run actions
+
+#new terminal and run the rasa shell
+rasa shell
+
+you can now ask the chatbot
+as for now this is the far i can do, for the front end i will be pushing some UI for this chatbot
+no worries guys ill keep update for the newer version i had. 
