@@ -209,14 +209,338 @@
     }
   },
   {
-  "intent": "nlu_fallback",
-  "responses": {
-    "answer": [
-      "I'm not sure I understand. Could you rephrase your question?"
-    ]
+    "intent": "nlu_fallback",
+    "responses": {
+      "answer": [
+        "I'm not sure I understand. Could you rephrase your question?"
+      ]
+    },
+    "metadata": {
+      "source": "system"
+    }
   },
-  "metadata": {
-    "source": "system"
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "intent": "buksu_IT",
+    "category": "courses",
+    "sub_category": "information_technology",
+    "responses": {
+      "answer": [
+        "The Bachelor of Science in Information Technology program includes the study of the utilization of both hardware and software technologies involving planning, installing, customizing, operating, managing and administering, and maintaining information technology infrastructure that provides computing solutions to address the needs of an organization.",
+        " ",
+        "The program prepares graduates to address various user needs involving the selection, development, application, integration and management of computing technologies within an organization."
+      ],
+      "follow_up": [
+      "OKay here are the other information of Bachelor of Science in Information Technology",
+      "QUALITY AWARDS",
+      "AACCUP Level III",
+      " ",
+      "PROGRAM OBJECTIVES",
+      "1. Provide students and IT graduates with:",
+      "   a. Broad-based ICT education that serves as the basis for personal growth and lifelong learning.",
+      "   b. Quality and technical education necessary to become ethical and productive professionals in the field of Information Technology.",
+      "   c. Competencies and skills to become globally competitive in response to exponential technological advancement.",
+      "2. Prepare students to become well versed in software installation, operation, development, maintenance and administration and familiar with hardware management and networking.",
+      "3. Equip students with:",
+      "   a. Management and problem solving skills relevant to IT professional practice.",
+      "   b. Knowledge and mastery on the concepts of tools and techniques applicable in different computing areas.",
+      "   c. Skills to effectively communicate with end-users, peers and organizational management in general.",
+      "4. Develop the students’ skills through active participation in community involvement and extension activities.",
+      "5. Enhance students’ technical and academic capabilities through research and development. development. (Institution-Based)",
+      " ",
+      "And those are the only data that i can give to you as of now, for more infomration you can visit any of this links",
+      "https://buksu.edu.ph/course/bsit/",
+      "https://www.facebook.com/BukSUCOTOfficial"
+      ],
+      "context_slots": {
+        "last_topic": "information_technology"
+      }
+    },
+    "metadata": {
+      "source": "COT"
+    }
+  },
+  {
+    "intent": "buksu_FT",
+    "category": "courses",
+    "sub_category": "food technology",
+    "responses": {
+      "answer": [
+        "Bachelor of Science in Food Technology is a four-year degree program design to develop professionals in food technology. The program focuses on a mix of pure and applied science, engineering, business, and entrepreneurial skills. It aims to produce professionals who have the capacity to apply the science and technology and related fields of study in post-harvest handling, preparation, processing, packaging, storage, distribution, and marketing of food to ensure food and nutrition security, quality, environmental sustainability and the well-being of individuals, families and communities. The program also aims to promote continued excellence in food science education."
+      ],
+      "follow_up": [
+        "OKay here are the other information of Bachelor of Science in Food Technology",
+        "QUALITY AWARDS",
+        "AACCUP Level III",
+        " ",
+        "PROGRAM OBJECTIVES",
+        "1. To be exposed to the different areas of responsibilities of a food technologist",
+        "2. To apply the knowledge in science in the field of food, specifically in the handling, processing and production",
+        "3. To acquire skills in the handling, preparation and processing of foods; product development skills; research skills; production and people management skills; quality assessment and sensorial evaluation skills; and entrepreneurial skills.",
+        "4. To have extensive exposure in the food industry, with its challenges and potentials",
+        "5. To develop the value of industry, initiative, creativity, service to mankind, productivity, and the spirit of inquiry",
+        " ",
+        "And those are the only data that i can give to you as of now, for more infomration you can visit any of this links",
+        "https://buksu.edu.ph/course/bsft/",
+        "https://www.facebook.com/BukSUCOTOfficial"
+      ],
+      "context_slots": {
+        "last_topic": "food technology"
+      }
+    },
+    "metadata": {
+      "source": "COT"
+    }
+  },
+  {
+    "intent": "buksu_ET",
+    "category": "courses",
+    "sub_category": "electronic technology",
+    "responses": {
+      "answer": [
+        "The Bachelor of Science and Electronics Technology program offers opportunities for students to learn and apply the scientific knowledge and methods in modern technology to support electronics technology activities in the field of industrial technology. Students are provided a focus on classroom instruction and hands-on laboratory and testing experiences. Moreover, the program prepares the students to become professionals, and be qualified for the positions in the field of electronics technology such as electronic systems analysis and design, technical sales and the service, and engineering operations and maintenance."
+      ],
+      "follow_up": [
+        "OKay here are the other information of Bachelor of Science in Electronics Technology",
+        "QUALITY AWARDS",
+        "AACCUP Level III",
+        " ",
+        "PROGRAM COMPETENCIES",
+        "The BS Electronics Technology program aims for the students to acquire the following competencies:",
+        "a. Demonstrate capabilities in innovative leadership for technological advancements.",
+        "b. Engage in lifelong learning and understanding of the need to keep abreast of the developments in the specific field of practice.(Philippine Framework or PQF level 6 descriptor)",
+        "c. Effectively communicate orally and writing using both English and Filipino.",
+        "d. Work effectively and independently in multi-disciplinary and multi-cultural teams.",
+        "e. Recognize professional, social and ethical responsibility",
+        " ",
+        "And those are the only data that i can give to you as of now, for more infomration you can visit any of this links",
+        "https://buksu.edu.ph/course/bset/",
+        "https://www.facebook.com/BukSUCOTOfficial"
+      ],
+      "context_slots": {
+        "last_topic": "electronic technology"
+      }
+    },
+    "metadata": {
+      "source": "COT"
+    }
+  },
+  {
+    "intent": "buksu_EMC",
+    "category": "courses",
+    "sub_category": "entertainment and multimedia computing",
+    "responses": {
+      "answer": [
+        "The Bachelor of Science in Entertainment and Multimedia Computing is the study and use of concepts, principles, and techniques of computing in the design and development of multimedia products and solutions. It includes various applications such as in science, entertainment, education, simulations and advertising.",
+        " ",
+        "The program enables the students to be knowledgeable of the whole pipeline of Digital Animation projects. The students will acquire the independence and creative competencies to articulate project design and requirements of new projects, not necessarily based on standard templates.",
+        " ",
+        "The Digital Animation Technology major is the study and application of fundamental and advanced theories and techniques in 2D and 3D animation, use and development for advancement of animation technologies and production of commercially acceptable content and viable solutions for different platforms such as broadcast, web and mobile cast."
+      ],
+      "follow_up": [
+        "PROGRAM OBJECTIVES",
+        "1. To prepare students and EMC graduates to be:",
+        "a. Game development professionals with specialized knowledge, competencies and values in designing, developing, and producing digital games and/or tools and in managing game development projects for various applications.",
+        "b. Digital animation professionals who are equipped with both creative and technical knowledge, skills, and values in conceptualizing, designing and producing animation products and solutions, and in managing such projects over different technology platforms.",
+        " ",
+        "2. To provide students with:",
+        "a. Comprehensive and relevant training for personal growth and lifelong learning.",
+        "b. Quality education necessary to become ethical professionals imbued with multi-cultural sensitivity and innovative leadership.",
+        "c. Cognitive abilities and technical skills to become globally competitive professionals.",
+        " ",
+        "3. To inculcate students’ social, ethical and professional responsibility through active participation in community involvement and extension activities.",
+        "4. To enhance students’ technical and academic capabilities through research and development.",
+        " ",
+        "And those are the only data that i can give to you as of now, for more infomration you can visit any of this links",
+        "https://buksu.edu.ph/course/bsemc-dat/",
+        "https://www.facebook.com/BukSUCOTOfficial"
+      ],
+      "context_slots": {
+        "last_topic": "entertainment and multimedia computing"
+      }
+    },
+    "metadata": {
+      "source": "COT"
+    }
+  },
+
+
+  
+
+
+
+
+  {
+    "intent": "exam_requirements",
+    "category": "admissions",
+    "sub_category": "examination_needs",
+    "responses": {
+      "answer": [
+        "What to bring on the examination day",
+        "Test takers must bring the following items:",
+        "1. Test Permit (can be downloaded from the BukSU admission website)",
+        "2. Application Form (can be downloaded from the BukSU admission website)",
+        "3. Pen",
+        "4. Pencil No. 2, eraser, and sharpener"
+      ],
+      "follow_up": [
+        "Make sure to prepare these items before the exam day to avoid any inconvenience.",
+        "For more details, you can check the BukSU admission website or contact the admissions office."
+      ],
+      "context_slots": {
+        "last_topic": "examination_needs"
+      }
+    },
+    "metadata": {
+      "source": "BukSU Admissions"
+    }
+  },
+  {
+    "intent": "exam_results",
+    "category": "admissions",
+    "sub_category": "examination_results",
+    "responses": {
+      "answer": [
+        "How and when will I know my examination result?",
+        "The schedule of releasing examination results will be posted on the BukSU Admission and Testing Facebook page.",
+        "Examination results will also be posted on your admission account around May to June."
+      ],
+      "follow_up": [
+        "Make sure to regularly check your admission account and the BukSU Admission and Testing Facebook page for updates.",
+        "If you encounter any issues accessing your results, you can contact the admissions office for assistance."
+      ],
+      "context_slots": {
+        "last_topic": "examination_results"
+      }
+    },
+    "metadata": {
+      "source": "BukSU Admissions"
+    }
+  },
+  {
+    "intent": "take_exam",
+    "category": "admissions",
+    "sub_category": "exam_application",
+    "responses": {
+      "answer": [
+        "How can I take the BukSU College Admission Test?",
+        "Follow these steps to apply for the BukSU College Admission Test:",
+        "Step 1: Access http://admissions.buksu.edu.ph. Register using your active Gmail account. Create your password and re-type it for verification.",
+        "Step 2: After creating an account, an email containing a confirmation link will be sent to your Gmail. Check your inbox and click the link to activate your account.",
+        "Step 3: Fill out all the necessary information and upload the documentary requirements.",
+        "Step 4: Select your preferred schedule (venue, date, and time) based on the availability of slots.",
+        "Step 5: You will get notifications when your application is accepted. Once accepted, download and print your Test Permit."
+      ],
+      "follow_up": [
+        "Make sure all your information and documents are correct to avoid delays in your application.",
+        "Keep track of your preferred schedule and check your email regularly for notifications."
+      ],
+      "context_slots": {
+        "last_topic": "exam_application"
+      }
+    },
+    "metadata": {
+      "source": "BukSU Admissions"
+    }
+  },
+  {
+    "intent": "application_next_step",
+    "category": "admissions",
+    "sub_category": "examination",
+    "responses": {
+      "answer": [
+        "I have already filled out the online application. What is the next step?",
+        "After you have filled out the application, select your preferred schedule and venue.",
+        "Make sure that you have completed the application process and prepare all the necessary requirements before the day of testing."
+      ],
+      "follow_up": [
+        "Double-check that all documents are uploaded correctly to avoid issues on the test day.",
+        "Keep an eye on your email for notifications regarding your schedule and Test Permit."
+      ],
+      "context_slots": {
+        "last_topic": "next_step_after_application"
+      }
+    },
+    "metadata": {
+      "source": "BukSU Admissions"
+    }
+  },
+  {
+    "intent": "no_slots",
+    "category": "admissions",
+    "sub_category": "examination",
+    "responses": {
+      "answer": [
+        "No Slots Available?",
+        "Evaluators are still checking applications. Stay logged in, go to Step 4, and refresh between 8 AM and 5 PM.",
+        "New slots may appear if others are denied."
+      ],
+      "follow_up": [
+        "Keep refreshing the schedule page regularly to catch any new available slots.",
+        "If you still cannot find a slot, contact the admissions office for assistance."
+      ],
+      "context_slots": {
+        "last_topic": "no_slots_available"
+      }
+    },
+    "metadata": {
+      "source": "BukSU Admissions"
+    }
+  },
+  {
+    "intent": "status_application",
+    "category": "admissions",
+    "sub_category": "examination",
+    "responses": {
+      "answer": [
+        "How would I know that my application to take the College Admission Test is accepted?",
+        "Applicants will be notified of the status of their application in their BukSU Admissions Account.",
+        "Login to the BukSU Admissions account from time to time to receive updates and feedback."
+      ],
+      "follow_up": [
+        "Make sure your login credentials are active to check for notifications.",
+        "Contact the admissions office if you do not receive updates within a reasonable timeframe."
+      ],
+      "context_slots": {
+        "last_topic": "application_status"
+      }
+    },
+    "metadata": {
+      "source": "BukSU Admissions"
+    }
+  },
+  {
+    "intent": "exam_fees",
+    "category": "admissions",
+    "sub_category": "examination",
+    "responses": {
+      "answer": [
+        "Are there fees for the College Admission Test?",
+        "College Admission Tests are offered for FREE at Bukidnon State University.",
+        "However, applicants who have already completed a bachelors degree (second course takers) need to pay 300 Php for the Admission Test.",
+        "They are not qualified to avail of the benefits of the Free Higher Education."
+      ],
+      "follow_up": [
+        "Make sure to check your eligibility before applying for the free test.",
+        "Second course takers should prepare the payment of 300 Php on or before the test schedule."
+      ],
+      "context_slots": {
+        "last_topic": "examination_fee"
+      }
+    },
+    "metadata": {
+      "source": "BukSU Admissions"
+    }
   }
-}
+  
 ]

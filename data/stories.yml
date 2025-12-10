@@ -51,3 +51,63 @@ stories:
   steps:
     - intent: ask_more
     - action: action_reply_from_json
+
+- story : ask about information technology
+  steps:
+    - intent: buksu_IT
+    - action: action_reply_from_json
+
+- story : ask about food technology
+  steps:
+    - intent: buksu_FT
+    - action: action_reply_from_json
+
+- story : ask about electronic technology
+  steps:
+    - intent: buksu_ET
+    - action: action_reply_from_json
+
+- story : ask about entertainment and multimedia computing
+  steps:
+    - intent: buksu_EMC
+    - action: action_reply_from_json
+
+
+
+
+- story : ask about examination requirements
+  steps:
+    - intent: exam_requirements
+    - action: action_reply_from_json
+
+- story : ask about how to know examination results
+  steps:
+    - intent: exam_results
+    - action: action_reply_from_json
+
+
+- story : ask about how to take admission test
+  steps:
+    - intent: take_exam
+    - action: action_reply_from_json
+
+- story : ask about what is the next step after application
+  steps:
+    - intent: application_next_step
+    - action: action_reply_from_json
+
+- story : ask about no slot available 
+  steps:
+    - intent: no_slots
+    - action: action_reply_from_json
+
+- story : ask about application status 
+  steps:
+    - intent: status_application
+    - action: action_reply_from_json
+
+- story : ask about how much is the application fee
+  steps:
+    - intent: exam_fees
+    - action: action_reply_from_json
+    

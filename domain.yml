@@ -13,6 +13,18 @@ intents:
   - buksu_med_loc
   - ask_more
   - nlu_fallback
+  - buksu_IT
+  - buksu_FT
+  - buksu_ET
+  - buksu_EMC
+  - exam_requirements
+  - exam_results
+  - take_exam
+  - application_next_step
+  - no_slots
+  - status_application
+  - exam_fees
+
 
 entities:
   - category
@@ -55,7 +67,7 @@ responses:
   utter_greet:
     - text: "Hello! How can I assist you today?"
   utter_goodbye:
-    - text: "Goodbye! Feel free to ask again."
+    - text: "Welcome as always, Feel free to ask again😊"
   utter_iamabot:
     - text: "I am a bot, here to help you."
 

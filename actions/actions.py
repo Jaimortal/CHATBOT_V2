@@ -103,8 +103,13 @@ class ActionReplyFromJsonHelper:
 
         # Main answer
         answer = responses_data.get("answer", "I'm sorry, I don't have an answer for that.")
+        # if isinstance(answer, list):
+        #     return random.choice(answer) if pick_random else answer[0]
+        # elif isinstance(answer, str):
+        #     return answer
         if isinstance(answer, list):
-            return random.choice(answer) if pick_random else answer[0]
+            # Output all answers instead of one
+            return "\n".join(answer)
         elif isinstance(answer, str):
             return answer
 
